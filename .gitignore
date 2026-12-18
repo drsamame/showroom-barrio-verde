@@ -1,0 +1,11 @@
+node_modules
+.next
+.env.local
+data/units.json
+data/visitas.jsonl
+data/contactos.json*
+data/promos.json*
+data/historial.jsonl
+*.tsbuildinfo
+out
+.estatico-tmp

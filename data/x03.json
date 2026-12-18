@@ -1,0 +1,457 @@
+{
+ "escenas": [
+  {
+   "id": "x03-ingreso",
+   "grupo": "X03",
+   "nombre": {
+    "es": "Ingreso",
+    "en": "Entrance"
+   },
+   "imagen": "/360/praux/x03-ingreso.webp",
+   "altura": 1.5,
+   "rumbo": 0,
+   "origen": "Praux3D",
+   "puntos": [
+    {
+     "a": "x03-pasillo-1",
+     "rumbo": 346.2,
+     "inclinacion": -22
+    },
+    {
+     "a": "hall-7",
+     "rumbo": 96,
+     "inclinacion": -18
+    }
+   ]
+  },
+  {
+   "id": "x03-sala",
+   "grupo": "X03",
+   "nombre": {
+    "es": "Sala",
+    "en": "Living room"
+   },
+   "imagen": "/360/praux/x03-sala.webp",
+   "altura": 1.5,
+   "rumbo": 0,
+   "origen": "Praux3D",
+   "puntos": [
+    {
+     "a": "x03-pasillo-3",
+     "rumbo": 219.7,
+     "inclinacion": -22
+    },
+    {
+     "a": "x03-comedor",
+     "rumbo": 132.3,
+     "inclinacion": -22
+    },
+    {
+     "a": "x03-balcon",
+     "rumbo": 46.9,
+     "inclinacion": -22
+    }
+   ]
+  },
+  {
+   "id": "x03-comedor",
+   "grupo": "X03",
+   "nombre": {
+    "es": "Cocina comedor",
+    "en": "Kitchen and dining"
+   },
+   "imagen": "/360/praux/x03-comedor.webp",
+   "altura": 1.5,
+   "rumbo": 0,
+   "origen": "Praux3D",
+   "puntos": [
+    {
+     "a": "x03-sala",
+     "rumbo": 295.9,
+     "inclinacion": -22
+    }
+   ]
+  },
+  {
+   "id": "x03-balcon",
+   "grupo": "X03",
+   "nombre": {
+    "es": "Balcón",
+    "en": "Balcony"
+   },
+   "imagen": "/360/praux/x03-balcon.webp",
+   "altura": 1.5,
+   "rumbo": 0,
+   "origen": "Praux3D",
+   "puntos": [
+    {
+     "a": "aerea-3",
+     "rumbo": 358.6,
+     "inclinacion": -22
+    },
+    {
+     "a": "x03-sala",
+     "rumbo": 223.5,
+     "inclinacion": -22
+    },
+    {
+     "a": "aerea-2",
+     "rumbo": 73.9,
+     "inclinacion": -22
+    }
+   ]
+  },
+  {
+   "id": "x03-pasillo-1",
+   "grupo": "X03",
+   "nombre": {
+    "es": "Pasillo 1",
+    "en": "Hallway 1"
+   },
+   "imagen": "/360/praux/x03-pasillo-1.webp",
+   "altura": 1.5,
+   "rumbo": 0,
+   "origen": "Praux3D",
+   "puntos": [
+    {
+     "a": "x03-ingreso",
+     "rumbo": 161.1,
+     "inclinacion": -22
+    },
+    {
+     "a": "x03-pasillo-2",
+     "rumbo": 0.2,
+     "inclinacion": -22
+    }
+   ]
+  },
+  {
+   "id": "x03-pasillo-2",
+   "grupo": "X03",
+   "nombre": {
+    "es": "Pasillo 2",
+    "en": "Hallway 2"
+   },
+   "imagen": "/360/praux/x03-pasillo-2.webp",
+   "altura": 1.5,
+   "rumbo": 0,
+   "origen": "Praux3D",
+   "puntos": [
+    {
+     "a": "x03-bano-secundario",
+     "rumbo": 172.0,
+     "inclinacion": -22
+    },
+    {
+     "a": "x03-pasillo-1",
+     "rumbo": 269.8,
+     "inclinacion": -22
+    },
+    {
+     "a": "x03-pasillo-3",
+     "rumbo": 2.6,
+     "inclinacion": -22
+    }
+   ]
+  },
+  {
+   "id": "x03-pasillo-3",
+   "grupo": "X03",
+   "nombre": {
+    "es": "Pasillo 3",
+    "en": "Hallway 3"
+   },
+   "imagen": "/360/praux/x03-pasillo-3.webp",
+   "altura": 1.5,
+   "rumbo": 0,
+   "origen": "Praux3D",
+   "puntos": [
+    {
+     "a": "x03-pasillo-2",
+     "rumbo": 176.7,
+     "inclinacion": -22
+    },
+    {
+     "a": "x03-dormitorio-secundario",
+     "rumbo": 125.9,
+     "inclinacion": -22
+    },
+    {
+     "a": "x03-dormitorio-principal",
+     "rumbo": 291.1,
+     "inclinacion": -22
+    },
+    {
+     "a": "x03-sala",
+     "rumbo": 13.9,
+     "inclinacion": -22
+    }
+   ]
+  },
+  {
+   "id": "x03-dormitorio-principal",
+   "grupo": "X03",
+   "nombre": {
+    "es": "Dormitorio principal",
+    "en": "Main bedroom"
+   },
+   "imagen": "/360/praux/x03-dormitorio-principal.webp",
+   "altura": 1.5,
+   "rumbo": 0,
+   "origen": "Praux3D",
+   "puntos": [
+    {
+     "a": "x03-pasillo-3",
+     "rumbo": 159.2,
+     "inclinacion": -22
+    },
+    {
+     "a": "x03-bano-principal",
+     "rumbo": 197.2,
+     "inclinacion": -22
+    }
+   ]
+  },
+  {
+   "id": "x03-bano-principal",
+   "grupo": "X03",
+   "nombre": {
+    "es": "Baño principal",
+    "en": "Main bathroom"
+   },
+   "imagen": "/360/praux/x03-bano-principal.webp",
+   "altura": 1.5,
+   "rumbo": 0,
+   "origen": "Praux3D",
+   "puntos": [
+    {
+     "a": "x03-dormitorio-principal",
+     "rumbo": 164.7,
+     "inclinacion": -22
+    }
+   ]
+  },
+  {
+   "id": "x03-dormitorio-secundario",
+   "grupo": "X03",
+   "nombre": {
+    "es": "Dormitorio secundario",
+    "en": "Second bedroom"
+   },
+   "imagen": "/360/praux/x03-dormitorio-secundario.webp",
+   "altura": 1.5,
+   "rumbo": 0,
+   "origen": "Praux3D",
+   "puntos": [
+    {
+     "a": "x03-pasillo-3",
+     "rumbo": 213.8,
+     "inclinacion": -22
+    }
+   ]
+  },
+  {
+   "id": "x03-bano-secundario",
+   "grupo": "X03",
+   "nombre": {
+    "es": "Baño secundario",
+    "en": "Second bathroom"
+   },
+   "imagen": "/360/praux/x03-bano-secundario.webp",
+   "altura": 1.5,
+   "rumbo": 0,
+   "origen": "Praux3D",
+   "puntos": [
+    {
+     "a": "x03-pasillo-2",
+     "rumbo": 210.5,
+     "inclinacion": -22
+    }
+   ]
+  },
+  {
+   "id": "esquina",
+   "grupo": "aereas",
+   "nombre": {
+    "es": "Frente",
+    "en": "Front"
+   },
+   "imagen": "/360/praux/esquina-propio.webp",
+   "noche": "/360/praux/esquina-propio-noche.webp",
+   "altura": 1.4,
+   "rumbo": 0,
+   "origen": "Praux3D",
+   "montaje": true,
+   "inclinacion": 24,
+   "puntos": [
+    {
+     "a": "aerea-1",
+     "rumbo": 326.4,
+     "inclinacion": 41,
+     "dron": true
+    },
+    {
+     "a": "aerea-2",
+     "rumbo": 2.6,
+     "inclinacion": 52,
+     "dron": true
+    },
+    {
+     "a": "aerea-3",
+     "rumbo": 34.2,
+     "inclinacion": 38,
+     "dron": true
+    },
+    {
+     "a": "peatonal-1",
+     "rumbo": 335.2,
+     "inclinacion": -6,
+     "distancia": 25
+    }
+   ],
+   "vista": {
+    "rumbo": -2,
+    "incl": 19,
+    "fov": 112
+   }
+  },
+  {
+   "id": "aerea-1",
+   "grupo": "aereas",
+   "nombre": {
+    "es": "Aérea izquierda",
+    "en": "Left aerial"
+   },
+   "imagen": "/360/praux/aerea-1-propio.webp",
+   "noche": "/360/praux/aerea-1-propio-noche.webp",
+   "altura": 1.5,
+   "rumbo": 0,
+   "origen": "Praux3D",
+   "puntos": [
+    {
+     "a": "aerea-2",
+     "rumbo": 144.0,
+     "inclinacion": -10
+    },
+    {
+     "a": "esquina",
+     "rumbo": 152.5,
+     "inclinacion": -41
+    },
+    {
+     "a": "peatonal-1",
+     "rumbo": 75.0,
+     "inclinacion": -55
+    }
+   ],
+   "montaje": true,
+   "inclinacion": -22,
+   "vista": {
+    "rumbo": 52,
+    "incl": -15,
+    "fov": 112
+   }
+  },
+  {
+   "id": "aerea-2",
+   "grupo": "aereas",
+   "nombre": {
+    "es": "Aérea centro",
+    "en": "Center aerial"
+   },
+   "imagen": "/360/praux/aerea-2-propio.webp",
+   "noche": "/360/praux/aerea-2-propio-noche.webp",
+   "altura": 1.5,
+   "rumbo": 0,
+   "origen": "Praux3D",
+   "puntos": [
+    {
+     "a": "aerea-1",
+     "rumbo": 335.0,
+     "inclinacion": -10
+    },
+    {
+     "a": "aerea-3",
+     "rumbo": 21.7,
+     "inclinacion": -10
+    },
+    {
+     "a": "esquina",
+     "rumbo": 343,
+     "inclinacion": -88.5
+    },
+    {
+     "a": "peatonal-1",
+     "rumbo": 340.3,
+     "inclinacion": -50
+    }
+   ],
+   "montaje": true,
+   "inclinacion": -22,
+   "vista": {
+    "rumbo": 6,
+    "incl": -27,
+    "fov": 108
+   }
+  },
+  {
+   "id": "aerea-3",
+   "grupo": "aereas",
+   "nombre": {
+    "es": "Aérea derecha",
+    "en": "Right aerial"
+   },
+   "imagen": "/360/praux/aerea-3-propio.webp",
+   "noche": "/360/praux/aerea-3-propio-noche.webp",
+   "altura": 1.5,
+   "rumbo": 0,
+   "origen": "Praux3D",
+   "puntos": [
+    {
+     "a": "aerea-2",
+     "rumbo": 268.1,
+     "inclinacion": -10
+    },
+    {
+     "a": "esquina",
+     "rumbo": 270.4,
+     "inclinacion": -38
+    },
+    {
+     "a": "peatonal-1",
+     "rumbo": 336.1,
+     "inclinacion": -36
+    }
+   ],
+   "montaje": true,
+   "inclinacion": -22,
+   "vista": {
+    "rumbo": 10,
+    "incl": 0,
+    "fov": 112
+   }
+  },
+  {
+   "id": "peatonal-1",
+   "grupo": "aereas",
+   "nombre": {
+    "es": "Frente",
+    "en": "Front"
+   },
+   "imagen": "/360/praux/peatonal-1-propio.webp",
+   "altura": 1.62,
+   "rumbo": 352,
+   "origen": "Praux3D",
+   "montaje": true,
+   "inclinacion": 24,
+   "puntos": [
+    {
+     "a": "esquina",
+     "rumbo": 106.4,
+     "inclinacion": -6,
+     "distancia": 25
+    }
+   ]
+  }
+ ]
+}

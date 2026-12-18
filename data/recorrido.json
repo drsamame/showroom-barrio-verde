@@ -1,0 +1,478 @@
+{
+ "escenas": [
+  {
+   "id": "701-sala",
+   "piso": 7,
+   "grupo": "701",
+   "nombre": {
+    "es": "Sala comedor",
+    "en": "Living room"
+   },
+   "imagen": "/360/701-sala.webp",
+   "altura": 1.5,
+   "rumbo": 180,
+   "puntos": [
+    {
+     "a": "701-dormitorio",
+     "rumbo": 10.6,
+     "inclinacion": -13.1,
+     "distancia": 4.07
+    },
+    {
+     "a": "hall-7",
+     "rumbo": 22.0,
+     "inclinacion": -12.8,
+     "distancia": 4.18
+    }
+   ]
+  },
+  {
+   "id": "701-dormitorio",
+   "piso": 7,
+   "grupo": "701",
+   "nombre": {
+    "es": "Dormitorio",
+    "en": "Bedroom"
+   },
+   "imagen": "/360/701-dormitorio.webp",
+   "altura": 1.5,
+   "rumbo": 305,
+   "puntos": [
+    {
+     "a": "701-sala",
+     "rumbo": 122.5,
+     "inclinacion": -22.2,
+     "distancia": 0.98
+    }
+   ]
+  },
+  {
+   "id": "702-sala",
+   "piso": 7,
+   "grupo": "702",
+   "nombre": {
+    "es": "Sala comedor",
+    "en": "Living room"
+   },
+   "imagen": "/360/702-sala.webp",
+   "altura": 1.5,
+   "rumbo": 160,
+   "puntos": [
+    {
+     "a": "702-dormitorio",
+     "rumbo": 83.4,
+     "inclinacion": -19.3,
+     "distancia": 2.71
+    },
+    {
+     "a": "702-dormitorio2",
+     "rumbo": 279.2,
+     "inclinacion": -11.5,
+     "distancia": 1.96
+    },
+    {
+     "a": "hall-7",
+     "rumbo": 42.3,
+     "inclinacion": -14.3,
+     "distancia": 3.72
+    }
+   ]
+  },
+  {
+   "id": "702-dormitorio",
+   "piso": 7,
+   "grupo": "702",
+   "nombre": {
+    "es": "Dormitorio 1",
+    "en": "Bedroom 1"
+   },
+   "imagen": "/360/702-dormitorio.webp",
+   "altura": 1.5,
+   "rumbo": 140,
+   "puntos": [
+    {
+     "a": "702-sala",
+     "rumbo": 326.6,
+     "inclinacion": -26.7,
+     "distancia": 0.79
+    }
+   ]
+  },
+  {
+   "id": "702-dormitorio2",
+   "piso": 7,
+   "grupo": "702",
+   "nombre": {
+    "es": "Dormitorio 2",
+    "en": "Bedroom 2"
+   },
+   "imagen": "/360/702-dormitorio2.webp",
+   "altura": 1.5,
+   "rumbo": 235,
+   "puntos": [
+    {
+     "a": "702-sala",
+     "rumbo": 38.1,
+     "inclinacion": -22.8,
+     "distancia": 0.95
+    }
+   ]
+  },
+  {
+   "id": "703-sala",
+   "piso": 7,
+   "grupo": "703",
+   "nombre": {
+    "es": "Sala comedor",
+    "en": "Living room"
+   },
+   "imagen": "/360/703-sala.webp",
+   "altura": 1.55,
+   "rumbo": 55,
+   "puntos": [
+    {
+     "a": "703-dormitorio",
+     "rumbo": 353.7,
+     "inclinacion": -19.2,
+     "distancia": 2.87
+    },
+    {
+     "a": "703-dormitorio2",
+     "rumbo": 328.0,
+     "inclinacion": -22.0,
+     "distancia": 2.48
+    },
+    {
+     "a": "hall-7",
+     "rumbo": 312.6,
+     "inclinacion": -15.3,
+     "distancia": 3.65
+    }
+   ]
+  },
+  {
+   "id": "703-dormitorio",
+   "piso": 7,
+   "grupo": "703",
+   "nombre": {
+    "es": "Dormitorio principal",
+    "en": "Main bedroom"
+   },
+   "imagen": "/360/703-dormitorio.webp",
+   "altura": 1.5,
+   "rumbo": 40,
+   "puntos": [
+    {
+     "a": "703-sala",
+     "rumbo": 257.0,
+     "inclinacion": -21.8,
+     "distancia": 1.0
+    }
+   ]
+  },
+  {
+   "id": "703-dormitorio2",
+   "piso": 7,
+   "grupo": "703",
+   "nombre": {
+    "es": "Dormitorio secundario",
+    "en": "Second bedroom"
+   },
+   "imagen": "/360/703-dormitorio2.webp",
+   "altura": 1.5,
+   "rumbo": 235,
+   "puntos": [
+    {
+     "a": "703-sala",
+     "rumbo": 8.7,
+     "inclinacion": -19.0,
+     "distancia": 1.16
+    }
+   ]
+  },
+  {
+   "id": "704-sala",
+   "piso": 7,
+   "grupo": "704",
+   "nombre": {
+    "es": "Sala comedor",
+    "en": "Living room"
+   },
+   "imagen": "/360/704-sala.webp",
+   "altura": 1.55,
+   "rumbo": 95,
+   "puntos": [
+    {
+     "a": "hall-7",
+     "rumbo": 282.5,
+     "inclinacion": -23.5,
+     "distancia": 2.3
+    }
+   ]
+  },
+  {
+   "id": "705-sala",
+   "piso": 7,
+   "grupo": "705",
+   "nombre": {
+    "es": "Sala comedor",
+    "en": "Living room"
+   },
+   "imagen": "/360/705-sala.webp",
+   "altura": 1.5,
+   "rumbo": 75,
+   "puntos": [
+    {
+     "a": "705-dormitorio",
+     "rumbo": 157.6,
+     "inclinacion": -19.2,
+     "distancia": 1.15
+    },
+    {
+     "a": "705-dormitorio2",
+     "rumbo": 259.0,
+     "inclinacion": -9.1,
+     "distancia": 5.92
+    },
+    {
+     "a": "hall-7",
+     "rumbo": 249.8,
+     "inclinacion": -14.0,
+     "distancia": 3.8
+    }
+   ]
+  },
+  {
+   "id": "705-dormitorio",
+   "piso": 7,
+   "grupo": "705",
+   "nombre": {
+    "es": "Dormitorio principal",
+    "en": "Main bedroom"
+   },
+   "imagen": "/360/705-dormitorio.webp",
+   "altura": 1.5,
+   "rumbo": 130,
+   "puntos": [
+    {
+     "a": "705-sala",
+     "rumbo": 270.0,
+     "inclinacion": -11.6,
+     "distancia": 1.95
+    }
+   ]
+  },
+  {
+   "id": "705-dormitorio2",
+   "piso": 7,
+   "grupo": "705",
+   "nombre": {
+    "es": "Dormitorio secundario",
+    "en": "Second bedroom"
+   },
+   "imagen": "/360/705-dormitorio2.webp",
+   "altura": 1.5,
+   "rumbo": 320,
+   "puntos": [
+    {
+     "a": "705-sala",
+     "rumbo": 99.5,
+     "inclinacion": -27.7,
+     "distancia": 0.76
+    }
+   ]
+  },
+  {
+   "id": "hall-7",
+   "piso": 7,
+   "grupo": "comun",
+   "nombre": {
+    "es": "Hall del piso 7",
+    "en": "7th floor hall"
+   },
+   "imagen": "/360/hall-7.webp",
+   "altura": 1.55,
+   "rumbo": 340,
+   "puntos": [
+    {
+     "a": "701-sala",
+     "rumbo": 269.6,
+     "inclinacion": -14.5,
+     "distancia": 3.88
+    },
+    {
+     "a": "702-sala",
+     "rumbo": 242.6,
+     "inclinacion": -16.2,
+     "distancia": 1.55
+    },
+    {
+     "a": "703-sala",
+     "rumbo": 91.3,
+     "inclinacion": -22.9,
+     "distancia": 1.06
+    },
+    {
+     "a": "704-sala",
+     "rumbo": 19.7,
+     "inclinacion": -17.6,
+     "distancia": 3.16
+    },
+    {
+     "a": "705-sala",
+     "rumbo": 7.0,
+     "inclinacion": -11.0,
+     "distancia": 5.16
+    },
+    {
+     "a": "lobby",
+     "rumbo": 354.3,
+     "inclinacion": -15.7,
+     "distancia": 3.55
+    },
+    {
+     "a": "piscina",
+     "rumbo": 348.1,
+     "inclinacion": -14.8,
+     "distancia": 1.7
+    }
+   ]
+  },
+  {
+   "id": "lobby",
+   "piso": 1,
+   "grupo": "comun",
+   "nombre": {
+    "es": "Lobby",
+    "en": "Lobby"
+   },
+   "imagen": "/360/lobby.webp",
+   "altura": 1.55,
+   "rumbo": 20,
+   "puntos": [
+    {
+     "a": "hall-7",
+     "rumbo": 286.6,
+     "inclinacion": -10.1,
+     "distancia": 5.64
+    }
+   ]
+  },
+  {
+   "id": "gimnasio",
+   "piso": 13,
+   "grupo": "comun",
+   "nombre": {
+    "es": "Gimnasio",
+    "en": "Gym"
+   },
+   "imagen": "/360/gimnasio.webp",
+   "altura": 1.55,
+   "rumbo": 230,
+   "puntos": [
+    {
+     "a": "coworking",
+     "rumbo": 31.0,
+     "inclinacion": -22.4,
+     "distancia": 1.09
+    },
+    {
+     "a": "piscina",
+     "rumbo": 25.2,
+     "inclinacion": -21.0,
+     "distancia": 1.17
+    }
+   ]
+  },
+  {
+   "id": "coworking",
+   "piso": 13,
+   "grupo": "comun",
+   "nombre": {
+    "es": "Coworking",
+    "en": "Coworking"
+   },
+   "imagen": "/360/coworking.webp",
+   "altura": 1.5,
+   "rumbo": 215,
+   "puntos": [
+    {
+     "a": "gimnasio",
+     "rumbo": 344.9,
+     "inclinacion": -13.4,
+     "distancia": 1.68
+    },
+    {
+     "a": "piscina",
+     "rumbo": 48.8,
+     "inclinacion": -21.8,
+     "distancia": 2.37
+    }
+   ]
+  },
+  {
+   "id": "parrillas",
+   "piso": 13,
+   "grupo": "comun",
+   "nombre": {
+    "es": "Zona de parrillas",
+    "en": "Grill area"
+   },
+   "imagen": "/360/parrillas.webp",
+   "altura": 1.6,
+   "rumbo": 270,
+   "puntos": [
+    {
+     "a": "piscina",
+     "rumbo": 183.4,
+     "inclinacion": -26.3,
+     "distancia": 2.13
+    },
+    {
+     "a": "coworking",
+     "rumbo": 229.1,
+     "inclinacion": -15.8,
+     "distancia": 3.72
+    }
+   ]
+  },
+  {
+   "id": "piscina",
+   "piso": 13,
+   "grupo": "comun",
+   "nombre": {
+    "es": "Piscina",
+    "en": "Pool"
+   },
+   "imagen": "/360/piscina.webp",
+   "altura": 1.8,
+   "rumbo": 95,
+   "puntos": [
+    {
+     "a": "parrillas",
+     "rumbo": 350.5,
+     "inclinacion": -28.7,
+     "distancia": 2.28
+    },
+    {
+     "a": "coworking",
+     "rumbo": 319.9,
+     "inclinacion": -21.9,
+     "distancia": 3.1
+    },
+    {
+     "a": "gimnasio",
+     "rumbo": 307.5,
+     "inclinacion": -27.9,
+     "distancia": 2.36
+    },
+    {
+     "a": "hall-7",
+     "rumbo": 320.2,
+     "inclinacion": -23.1,
+     "distancia": 2.93
+    }
+   ]
+  }
+ ]
+}

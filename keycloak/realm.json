@@ -1,0 +1,123 @@
+{
+  "realm": "barrio-verde",
+  "enabled": true,
+  "displayName": "Barrio Verde 2",
+  "bruteForceProtected": true,
+  "roles": {
+    "realm": [
+      {
+        "name": "showroom-admin",
+        "description": "Administrador: todo el panel"
+      },
+      {
+        "name": "showroom-gerencia",
+        "description": "Gerencia: estadísticas, ver contactos e inventario, editar promociones"
+      },
+      {
+        "name": "showroom-ventas",
+        "description": "Ventas: contactos e inventario (editar), sin estadísticas ni borrar contactos"
+      }
+    ]
+  },
+  "clients": [
+    {
+      "clientId": "showroom-admin",
+      "name": "Showroom (admin)",
+      "enabled": true,
+      "protocol": "openid-connect",
+      "publicClient": false,
+      "secret": "${KEYCLOAK_CLIENT_SECRET}",
+      "standardFlowEnabled": true,
+      "implicitFlowEnabled": false,
+      "directAccessGrantsEnabled": false,
+      "serviceAccountsEnabled": false,
+      "fullScopeAllowed": true,
+      "redirectUris": [
+        "http://localhost:3123/api/auth/callback",
+        "http://localhost:3000/api/auth/callback"
+      ],
+      "attributes": {
+        "pkce.code.challenge.method": "S256",
+        "post.logout.redirect.uris": "http://localhost:3123/admin##http://localhost:3000/admin##http://localhost:3123/##http://localhost:3000/"
+      }
+    }
+  ],
+  "users": [
+    {
+      "username": "admin-demo",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "admin-demo@example.test",
+      "firstName": "Admin",
+      "lastName": "Demo",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "${KEYCLOAK_DEMO_PASSWORD}",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "showroom-admin"
+      ]
+    },
+    {
+      "username": "visitante-demo",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "visitante-demo@example.test",
+      "firstName": "Visitante",
+      "lastName": "Demo",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "${KEYCLOAK_DEMO_PASSWORD}",
+          "temporary": false
+        }
+      ],
+      "realmRoles": []
+    },
+    {
+      "username": "gerencia-demo",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "gerencia-demo@example.test",
+      "firstName": "Gerencia",
+      "lastName": "Demo",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "${KEYCLOAK_DEMO_PASSWORD}",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "showroom-gerencia"
+      ]
+    },
+    {
+      "username": "ventas-demo",
+      "enabled": true,
+      "emailVerified": true,
+      "email": "ventas-demo@example.test",
+      "firstName": "Ventas",
+      "lastName": "Demo",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "${KEYCLOAK_DEMO_PASSWORD}",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "showroom-ventas"
+      ]
+    }
+  ],
+  "internationalizationEnabled": true,
+  "supportedLocales": [
+    "es",
+    "en"
+  ],
+  "defaultLocale": "es"
+}
