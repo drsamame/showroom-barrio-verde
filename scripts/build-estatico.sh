@@ -13,4 +13,5 @@ rsync -a --exclude node_modules --exclude .next --exclude out --exclude .estatic
 rm -rf "$RAIZ/out"
 cp -R "$COPIA/out" "$RAIZ/out"
 touch "$RAIZ/out/.nojekyll"
+rm -rf "$COPIA"
 echo "Listo: $RAIZ/out (prefijo: '${PREFIJO}')"
